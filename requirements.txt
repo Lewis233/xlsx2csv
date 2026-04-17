@@ -1,0 +1,12 @@
+# xlsx2csv 依赖包
+pandas>=1.5.0
+openpyxl>=3.0.0
+python-dateutil>=2.8.2
+pytz>=2020.1
+numpy>=1.22.0
+
+# 开发依赖（可选）
+black>=22.0.0  # 代码格式化
+flake8>=5.0.0  # 代码检查
+pytest>=7.0.0  # 测试框架
+mypy>=0.991    # 类型检查
